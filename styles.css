@@ -359,75 +359,10 @@ details.subs li { display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
 }
 
 /* ===== 인쇄(PDF) ===== */
-@page { size: A4; margin: 12mm 13mm 14mm; }
-body.print { background: #fff; font-size: 10pt; line-height: 1.55; }
-.print { --radius: 6px; }
-.print a { color: var(--accent); text-decoration: none; }
-.print .cover { break-after: page; }
-.print .cover h1 { font-size: 28pt; margin-top: 4mm; }
-.print .hero-tag { font-size: 14pt; }
-.print .meta-line { font-size: 9.6pt; color: var(--muted); margin-bottom: 4mm; }
-.print .lead { font-size: 10.4pt; max-width: none; }
-.print .sub { margin: 12px 0 6px; font-size: 9.6pt; break-after: avoid; }
-.print .strengths { grid-template-columns: 1fr; gap: 6px; margin: 0; }
-.print .strengths li { padding: 8px 12px; }
-.print .strengths p { font-size: 9.2pt; }
-.print .highlights { gap: 8px; margin: 0; }
-.print .highlights li { padding: 8px 10px; break-inside: avoid; }
-.print .h-val { font-size: 15pt; }
-.print .h-note, .print .h-label { font-size: 8pt; }
-.print .how { margin-top: 12px; padding: 8px 12px; }
-.print .cover .legend { display: none; }
-.print .closing .legend { margin-top: 6px; }
-.print .how p { font-size: 8.6pt; margin-bottom: 6px; }
-.print .legend { gap: 4px 14px; }
-.print .legend li { font-size: 8pt; }
-.print .part { margin: 0 0 10px; font-size: 11pt; break-after: avoid; }
-.print .ov-page { break-after: page; }
-.print .ov { gap: 8px; }
-.print .ov-row { grid-template-columns: 1.25fr 1.35fr; padding: 10px 12px; break-inside: avoid; }
-.print .ov-link { grid-column: 1 / -1; text-align: left; font-size: 8.6pt; margin-top: -4px; }
-.print .ov-name { font-size: 11.5pt; }
-.print .ov-pitch, .print .ov-res li { font-size: 9.4pt; }
-.print .ov-meta, .print .ov-res em { font-size: 8.6pt; }
-.print .ov-res strong { font-size: 10.6pt; }
-.print .cases-page .part { margin-top: 0; }
-.print .cases { gap: 12px; }
-.print .case { padding: 14px 16px; break-inside: avoid; }
-.print .case h3 { font-size: 13.4pt; margin: 5px 0 11px; max-width: none; }
-.print .c-kicker { font-size: 8pt; }
-.print .flow { margin-bottom: 10px; }
-.print .flow li { padding: 6px 8px 7px 10px; min-height: 0; }
-.print .flow li strong { font-size: 9.4pt; }
-.print .flow li span { font-size: 8.2pt; }
-.print .paar { gap: 8px; }
-.print .paar section { padding: 9px 11px; font-size: 9.5pt; line-height: 1.6; }
-.print .paar h5 { font-size: 9pt; margin-bottom: 5px; }
-.print .paar h5 b { width: 16px; height: 16px; font-size: 8.4pt; }
-.print .paar li { margin-bottom: 2px; }
-.print .case .chart { margin-top: 8px; padding: 8px 10px; break-inside: avoid; }
-.print .chart-title { font-size: 9pt; }
-.print .chart-row { font-size: 9pt; grid-template-columns: 100px 1fr 46px; margin: 3px 0; }
-.print .chart-track { height: 12px; }
-.print .chart-caption { font-size: 7.6pt; }
-.print .closing { break-before: auto; margin-top: 10mm; }
-.print .closing .part { margin-top: 0; }
-.print .ev-block { break-inside: avoid; }
-.print .chips li { font-size: 8.4pt; padding: 3px 8px; }
-.print .scope { margin: 6px 0; gap: 8px; }
-.print .scope > div { padding: 9px 11px; font-size: 9.4pt; }
-.print .ai-text { font-size: 9.4pt; }
-.print .ai-table { font-size: 9.2pt; }
-.print .lim li { font-size: 9.2pt; }
-.print .others { gap: 5px; }
-.print .others li { font-size: 9.4pt; grid-template-columns: 100px 1fr; }
-.print .contact { font-size: 9pt; line-height: 1.7; margin-top: 10px; }
-.print .pdf-link { display: none; }
 
 /* 줄바꿈 */
 p, li { text-wrap: pretty; }
 h2, h3, .pc-pitch, .c-brief, .pj-tag { text-wrap: balance; }
-.print .paar section { grid-template-columns: 58px minmax(0, 1fr); gap: 10px; padding: 7px 10px; }
 @media screen and (max-width: 560px) { .paar section { grid-template-columns: 1fr; gap: 4px; } }
 
 /* 예시 */
@@ -440,88 +375,20 @@ h2, h3, .pc-pitch, .c-brief, .pj-tag { text-wrap: balance; }
 .ex-arrow { color: #9aa3ab; text-align: center; }
 .ex-note { font-size: 13px; color: var(--muted); }
 @media screen and (max-width: 560px) { .ex li { grid-template-columns: 1fr 16px 1fr; } .ex-note { grid-column: 1 / -1; } }
-.print .ex { padding: 8px 12px; margin-top: 8px; break-inside: avoid; }
-.print .ex li { font-size: 9.5pt; padding: 4px 0; }
 
 /* PDF: 프로젝트 단위 구성 */
-.print .cover { break-after: page; }
-.print .cover .lead { margin-bottom: 4mm; }
-.print .cv { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
-.print .cv-row { display: grid; grid-template-columns: 22px minmax(0, 1fr) 190px; gap: 10px; align-items: start; padding: 9px 12px; border: 1px solid var(--line); border-radius: 8px; background: #fff; break-inside: avoid; }
-.print .cv-sub { background: #fafbfc; }
-.print .cv-n { font-size: 9pt; font-weight: 800; color: var(--accent); padding-top: 2px; }
-.print .cv-head { font-size: 10.6pt; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
-.print .cv-tier { font-size: 8pt; color: var(--muted); border: 1px solid var(--line); padding: 1px 7px; border-radius: 99px; }
-.print .cv-main p { font-size: 9.2pt; color: #2b3640; margin-top: 2px; }
-.print .cv-res { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; }
-.print .cv-res li { display: flex; flex-direction: column; font-size: 8pt; color: var(--muted); }
-.print .cv-res strong { font-size: 10.4pt; color: var(--ink); line-height: 1.25; }
-.print .pjp { break-before: page; }
-.print .pj-subs { break-before: page; }
-.print .pj-subs .pjp { break-before: auto; margin-top: 8mm; }
-.print .pjp-sub { border-top: 1px solid var(--line); padding-top: 6mm; }
-.print .pjp-title { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-.print .pjp-title h2 { font-size: 17pt; margin: 0; }
-.print .pjp-tag { font-size: 10.6pt; color: #2b3640; margin: 3px 0 7px; }
-.print .pjp-sum { font-size: 9.8pt; margin-bottom: 7px; }
-.print .meta { font-size: 9pt; gap: 5px; margin: 6px 0 9px; }
-.print .meta div { grid-template-columns: 38px 1fr; gap: 8px; }
-.print .metrics { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 7px; margin: 8px 0; }
-.print .metric { padding: 7px 9px; break-inside: avoid; gap: 2px; }
-.print .m-label { font-size: 8pt; }
-.print .m-value { font-size: 13pt; }
-.print .m-note { font-size: 7.6pt; }
-.print .pjp .sub { margin: 11px 0 6px; }
-.print .arch { padding: 10px 12px 8px; margin-top: 2px; break-inside: avoid; }
-.print .arch-grid { gap: 20px; }
-.print .arch-stage h4 { font-size: 8pt; padding-bottom: 4px; }
-.print .arch-stage:not(:last-child)::after { right: -16px; top: 22px; font-size: 12pt; }
-.print .arch-node { padding: 6px 8px; }
-.print .arch-node strong { font-size: 9pt; }
-.print .arch-node span { font-size: 7.8pt; }
-.print .arch figcaption { font-size: 8pt; margin-top: 8px; }
-.print .c-proj, .print .c-kicker .kind { display: none; }
-.print .cases { gap: 10px; }
-.print .pjp .case { padding: 11px 13px; }
-.print .pjp .case h3 { font-size: 11.6pt; margin: 3px 0 8px; }
-.print .pjp .lim { margin: 0; }
-.print .closing { break-before: page; margin-top: 0; }
 /* PDF: 여백 조정 */
-.print .pjp .paar section { padding: 6px 10px; font-size: 9.2pt; line-height: 1.55; }
-.print .pjp .case { padding: 9px 12px; }
-.print .pjp .flow { margin-bottom: 7px; }
-.print .pjp .chart, .print .pjp .ex { margin-top: 6px; }
-.print .pjp .cases { gap: 8px; }
-.print .pjp .sub { margin: 8px 0 5px; }
-.print .pjp .lim li { font-size: 8.8pt; margin-bottom: 3px; }
-.print .metrics { margin: 6px 0; }
-.print .arch-node { padding: 5px 7px; }
-.print .arch { padding: 8px 10px 6px; }
-.print .pjp-sum { font-size: 9.4pt; margin-bottom: 5px; }
-.print .pjp .meta { margin: 4px 0 6px; gap: 3px; }
-.print .metric { padding: 6px 8px; }
-.print .m-note { line-height: 1.4; }
-.print .pjp .lim { columns: 2; column-gap: 18px; }
-.print .pjp .lim li { break-inside: avoid; }
 
 .ai-sec { margin-bottom: 28px; }
 .ai-sec .sub { font-size: 16px; margin-bottom: 8px; }
 
 /* PDF 기술·기타 구역 구분 */
-.print .closing .ev-block, .print .closing .cl-block { margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--line); }
-.print .closing .evidence > .ev-block:first-child { margin-top: 6px; }
-.print .closing .sub { margin: 0 0 8px; font-size: 11pt; color: var(--accent); }
-.print .closing .others { gap: 8px; }
-.print .closing .contact { margin: 0; }
 
 /* 결과 이미지 */
 .shot { margin: 6px 0 0; border: 1px solid var(--line); border-radius: 12px; background: #fff; padding: 12px; }
 .proj-page .shot { max-width: 760px; margin-left: auto; margin-right: auto; }
 .shot img { display: block; width: 100%; height: auto; border-radius: 8px; }
 .shot figcaption { margin-top: 10px; font-size: 12.5px; color: var(--muted); }
-.print .shot { padding: 8px; break-inside: avoid; }
-.print .shot img { max-width: 150mm; margin: 0 auto; }
-.print .shot figcaption { font-size: 8pt; margin-top: 6px; }
 
 /* 수상 이미지 */
 .pj-ov.has-aw { display: grid; grid-template-columns: minmax(0, 1fr) 210px; gap: 28px; align-items: start; }
@@ -536,37 +403,16 @@ h2, h3, .pc-pitch, .c-brief, .pj-tag { text-wrap: balance; }
 .pc-brief { margin-top: 12px; padding: 10px 12px; border-left: 3px solid var(--accent); background: var(--accent-soft); border-radius: 0 8px 8px 0; font-size: 14px; line-height: 1.65; color: #1d2730; }
 .pc-brief strong { font-weight: 800; color: var(--accent); }
 .pc-brief .basis { margin-left: 4px; vertical-align: 1px; }
-.print .cv-row { grid-template-columns: 22px minmax(0, 1fr) 170px; }
-.print .cv-brief { font-size: 8.8pt; color: var(--muted); margin-top: 3px; }
-.print .cv-brief strong { color: var(--ink); }
-.print .cv-res:empty { display: none; }
 
 /* 카드 핵심 수치 */
 .pc-keys { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); }
 .pc-keys li { display: flex; flex-direction: column; gap: 3px; align-items: flex-start; min-width: 0; }
 .pc-keys strong { font-size: 21px; font-weight: 800; letter-spacing: -.01em; line-height: 1.2; color: var(--accent); }
 .pc-keys span { font-size: 12.5px; color: var(--muted); font-weight: 600; }
-.print .cv-row { grid-template-columns: 22px minmax(0, 1fr) 200px; }
 
 /* PDF: 쪽 채움 개선(프로젝트별 새 쪽 강제 해제, 묶음 단위로만 나눔) */
-.print .pjp { break-before: auto; margin-top: 8mm; }
-.print .cover + .pjp { margin-top: 0; }
-.print .pjp-top { break-inside: avoid; }
-.print .pj-subs { break-before: auto; margin-top: 8mm; }
-.print .closing { break-before: auto; margin-top: 8mm; }
-.print .pjp-ov.has-aw { display: grid; grid-template-columns: minmax(0, 1fr) 30mm; gap: 8mm; align-items: start; }
-.print .award { margin: 0; }
-.print .award img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 3px; }
 /* PDF: 사례는 쪽을 넘나들 수 있게, 행 단위로만 나눔 */
-.print .case { break-inside: auto; }
-.print .case .c-head, .print .case .c-kicker, .print .case h3 { break-after: avoid; }
-.print .case .flow { break-inside: avoid; break-after: avoid; }
-.print .paar section { break-inside: avoid; }
-.print .case .chart, .print .case .ex { break-inside: avoid; }
 /* PDF: 프로젝트 사이 구분선 */
-.print .pjp + .pjp, .print .pj-subs { border-top: 2px solid var(--ink); padding-top: 6mm; margin-top: 9mm; }
-.print .pj-subs .pjp-sub { border-top: 1px dashed #aab3bd; padding-top: 5mm; margin-top: 7mm; }
-.print .pj-subs .part + .pjp-sub { border-top: 0; padding-top: 0; margin-top: 0; }
 .items-intro { margin: 0 0 10px; color: var(--muted); font-size: 14.5px; line-height: 1.7; }
 
 /* 사례 블록: 수치·타임라인·비교표 */
@@ -602,11 +448,9 @@ h2, h3, .pc-pitch, .c-brief, .pj-tag { text-wrap: balance; }
 .pc-cases span { font-size: 13px; line-height: 1.55; color: var(--muted); }
 
 /* AI 활용 */
-.print .pc-cases a { padding: 6px 9px; }
 
 .cases-toggle { margin-left: 12px; font: inherit; font-size: 12.5px; font-weight: 700; color: var(--accent); background: none; border: 1px solid var(--line); border-radius: 999px; padding: 3px 12px; cursor: pointer; vertical-align: middle; }
 .cases-toggle:hover { border-color: var(--accent); background: var(--accent-soft); }
-.print .cases-toggle { display: none; }
 
 /* 대표 프로젝트 카드(결과 중심) */
 .pc-period { margin-left: auto; font-size: 12.5px; color: var(--muted); }
@@ -631,12 +475,6 @@ h2, h3, .pc-pitch, .c-brief, .pj-tag { text-wrap: balance; }
 .lim-t { font-size: 14.5px; font-weight: 800; margin: 0; color: var(--ink); }
 .lim-d { font-size: 13.5px; line-height: 1.6; color: var(--muted); }
 @media screen and (max-width: 560px) { .lim-rich li { grid-template-columns: 1fr; gap: 6px; } }
-.print .lim-rich { gap: 4px; }
-.print .lim-rich li { padding: 5px 8px; grid-template-columns: 56px minmax(0, 1fr); gap: 8px; break-inside: avoid; }
-.print .lim-t { font-size: 9pt; }
-.print .lim-d { font-size: 8.4pt; }
-.print .lim-k { font-size: 7.6pt; padding: 2px 5px; }
-.print .pjp .lim-rich { columns: 1; }
 
 /* 결과: 전 → 후 예시 */
 .pc-ex { display: grid; grid-template-columns: minmax(0, 1fr) 24px minmax(0, 1.25fr); gap: 10px; align-items: stretch; margin-top: 8px; }
@@ -650,8 +488,6 @@ h2, h3, .pc-pitch, .c-brief, .pj-tag { text-wrap: balance; }
 .pj-ex { margin-top: 0; }
 .ex2-cap { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
 @media screen and (max-width: 560px) { .pc-ex { grid-template-columns: 1fr; } .ex2-arrow { transform: rotate(90deg); } }
-.print .pc-ex .ex2-col { padding: 6px 8px; }
-.print .ex2-col p { font-size: 8.8pt; }
 
 .ex2-mono p { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'D2Coding', monospace; font-size: 12.5px; font-weight: 500; line-height: 1.7; }
 .ex2-col p.ex2-flow { white-space: pre-line; }
@@ -661,7 +497,6 @@ h2, h3, .pc-pitch, .c-brief, .pj-tag { text-wrap: balance; }
 .c-code span { font-weight: 800; color: var(--faint); letter-spacing: .02em; }
 .c-code a { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; color: var(--accent); text-decoration: none; border: 1px solid var(--line); border-radius: 6px; padding: 2px 8px; background: #fff; }
 .c-code a:hover { border-color: var(--accent); background: var(--accent-soft); }
-.print .c-code { display: none; }
 
 .legend-line { margin: 12px 0 0; }
 .legend-line summary { cursor: pointer; font-size: 12.5px; font-weight: 700; color: var(--muted); padding: 4px 0; }
@@ -671,24 +506,8 @@ h2, h3, .pc-pitch, .c-brief, .pj-tag { text-wrap: balance; }
 
 
 /* PDF: 표·수치 카드·타임라인은 쪽 중간에서 끊지 않음 */
-.print .cmp, .print .case .c-stats, .print .case .tl, .print .case .ex2, .print .cmp tr, .print .tl li { break-inside: avoid; }
-.print .cmp .ex-title { break-after: avoid; }
-.print .case .tl { break-inside: auto; }
 
 /* PDF: 큰 블록은 쪽을 넘나들 수 있게 하고, 작은 사례 카드는 통째로 둔다 */
-.print .pjp-top { break-inside: auto; }
-.print .pjp-head, .print .pjp-meta, .print .metrics { break-inside: avoid; }
-.print .case.keep { break-inside: avoid; }
-.print .paar-tail { break-inside: avoid; }
-.print .paar-tail { border-top: 1px solid var(--line); }
-.print .chunk1 { break-inside: avoid; }
-.print .pjp .lim { break-inside: avoid; }
-.print .paar.keep { break-inside: avoid; }
-.print .pjp-head { break-after: avoid; }
-.print .pjp-ov { break-inside: avoid; }
-.print .cl-note { margin: 8px 0 0; font-size: 9pt; color: var(--muted); }
-.print .cases { display: block; }
-.print .cases > .case + .case { margin-top: 12px; }
 
 /* 대표 프로젝트 카드: 검증·담당 불릿 */
 .pc-points { list-style: none; margin: 8px 0 10px; padding: 0; display: grid; gap: 5px; }
@@ -709,7 +528,6 @@ h2, h3, .pc-pitch, .c-brief, .pj-tag { text-wrap: balance; }
 .pc-keys li.wide { flex-direction: row; align-items: baseline; gap: 10px; flex-wrap: wrap; width: 100%; }
 .pc-keys li.wide strong { font-size: 18px; }
 .pc-exlabel { margin-top: 12px; font-size: 12px; font-weight: 700; letter-spacing: .04em; color: var(--faint); }
-.print .cv-event { font-size: 8pt; font-weight: 700; color: #8a5a00; background: #fff4d6; border: 1px solid #f0d28a; padding: 1px 7px; border-radius: 99px; }
 
 /* 그 밖의 프로젝트: 접이식 카드 */
 .xcards { list-style: none; margin: 12px 0 20px; padding: 0; display: grid; gap: 10px; }
@@ -738,17 +556,7 @@ h2, h3, .pc-pitch, .c-brief, .pj-tag { text-wrap: balance; }
 .pc-ps .ps-a dt { color: var(--accent); }
 .pc-ps .ps-a dd { font-size: 16.5px; font-weight: 800; letter-spacing: -.01em; color: var(--ink); }
 .pc-ps + .pc-points { margin-top: -6px; }
-.print .cv-ps { margin-top: 3px; gap: 2px; }
-.print .cv-ps div { grid-template-columns: 24px minmax(0, 1fr); gap: 5px; }
-.print .cv-ps dt { font-size: 7.8pt; font-weight: 700; color: var(--faint); }
-.print .cv-ps dd { margin: 0; font-size: 9pt; line-height: 1.45; color: #4a5661; }
-.print .cv-ps .ps-a dt { color: var(--accent); }
-.print .cv-ps .ps-a dd { font-weight: 800; color: var(--ink); }
 
-.print .cv-subline { margin-top: 8px; font-size: 8.8pt; color: var(--muted); }
-.print .cv-subline strong { color: var(--ink); margin-right: 6px; }
-.print .cv-subline span { color: var(--faint); }
-.print .cv-dot { color: var(--faint); }
 
 /* 첫 화면: 학력 한 줄 · 핵심 근거 · 운영 한 줄 · 분야 선택 */
 .hero-edu { font-size: 15px; font-weight: 600; color: var(--muted); }
@@ -822,30 +630,11 @@ h2, h3, .pc-pitch, .c-brief, .pj-tag { text-wrap: balance; }
   .ai-guards li { grid-template-columns: 1fr; padding: 10px 0; }
   .hero-ai { margin-left: 0; width: 100%; }
 }
-.print .ai-lead { font-size: 11pt; }
-.print .ai-origin { margin-top: 5px; padding: 6px 10px; font-size: 8.8pt; }
-.print .ai-flow { margin-top: 8px; gap: 5px; grid-template-columns: repeat(5, minmax(0, 1fr)); }
-.print .ai-flow li { padding: 5px 7px; }
-.print .ai-k { font-size: 8.8pt; }
-.print .ai-who { font-size: 7.8pt; }
-.print .ai-guard-head { margin-top: 9px; font-size: 7.6pt; }
-.print .ai-guard-head, .print .ai-guards li { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr) 70px; gap: 2px 10px; }
-.print .ai-guards li { padding: 3.5px 4px; break-inside: avoid; }
-.print .ai-risk, .print .ai-guards strong { font-size: 8.4pt; }
-.print .ai-scope { font-size: 7.6pt; }
-.print .ai-miss { margin-top: 8px; padding: 7px 10px; break-inside: avoid; }
-.print .ai-miss h5, .print .ai-miss p { font-size: 8.6pt; }
-.print .ai-block { break-inside: avoid; }
 /* 웹: AI 섹션을 "그 밖의 프로젝트"와 같은 급의 구획으로 분리 */
 .web .ai-sec { margin-top: 56px; padding-top: 32px; border-top: 2px solid var(--ink); }
 .web .ai-sec .ev-block > .sub { margin: 0 0 10px; font-size: 24px; font-weight: 800; letter-spacing: -.01em; color: var(--ink); }
 .web .ai-sec .ai-lead { font-size: 17px; color: #1d4f91; }
 /* PDF 마무리 쪽: AI 섹션이 늘어도 다음 쪽으로 넘치지 않도록 여백 축소 */
-.print .closing .ev-block, .print .closing .cl-block { margin-top: 10px; padding-top: 8px; }
-.print .closing .evidence > .ev-block:first-child { margin-top: 2px; }
-.print .closing .sub { margin: 4px 0 6px; }
-.print .closing .ai-guards li { padding: 2.5px 4px; }
-.print .closing .ai-flow { margin-top: 6px; }
 
 /* 팀 프로젝트 카드의 내 담당 묶음 */
 .pc-mine { margin: 8px 0 10px; padding: 10px 14px 8px; border-left: 3px solid var(--accent); background: #f7f8fa; border-radius: 0 8px 8px 0; }
@@ -944,10 +733,6 @@ h2, h3, .pc-pitch, .c-brief, .pj-tag { text-wrap: balance; }
 .ln-end.ln-main { color: #1d4f91; }
 .ln-end.ln-ref { color: var(--muted); }
 .ln-x { display: flex; justify-content: space-between; margin: 6px 58px 0 46px; font-size: 11.5px; color: var(--muted); }
-.print .ln-plot { height: 170px; }
-.print .day-lead, .print .coin td span, .print .coin th { font-size: 9pt; }
-.print .coin { break-inside: avoid; }
-.print .line { break-inside: avoid; }
 
 .day-lead { margin: 0 0 16px; font-size: 14.5px; line-height: 1.75; }
 
@@ -965,8 +750,6 @@ h2, h3, .pc-pitch, .c-brief, .pj-tag { text-wrap: balance; }
 .verdict .vd-head { font-size: 15px; font-weight: 800; }
 .verdict .vd-head em { font-style: normal; font-size: 12.5px; color: #1d4f91; margin-right: 8px; }
 .verdict .vd-d { margin-top: 3px; font-size: 13.5px; color: var(--muted); }
-.print .verdict { break-inside: avoid; }
-.print .verdict .vd-head, .print .verdict .vd-d { font-size: 9pt; }
 .need { margin: 0; }
 .need p { margin: 0; word-break: keep-all; }
 .need .need-lead { margin-bottom: 10px; }
@@ -987,8 +770,6 @@ h2, h3, .pc-pitch, .c-brief, .pj-tag { text-wrap: balance; }
 .heat tbody th { text-align: left; color: var(--ink); }
 .heat td span { display: block; text-align: center; font-size: 13.5px; font-weight: 700; color: #111820; border: 1px solid var(--line); border-radius: 8px; padding: 8px 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .heat figcaption { margin-top: 4px; font-size: 12.5px; color: var(--muted); }
-.print .need p, .print .need-pain span, .print .heat th, .print .heat td span { font-size: 9pt; }
-.print .need li, .print .need-merge, .print .heat { break-inside: avoid; }
 @media (max-width: 640px) { .need li { grid-template-columns: 1fr; gap: 18px; } .need li + li { margin-top: 8px; } .need-solve::before { content: '↓'; left: 50%; top: -11px; } .heat table { border-spacing: 2px; } .heat thead td, .heat tbody th { width: 38px; } .heat th { font-size: 11px; } .heat td span { font-size: 11.5px; } }
 .c-sample { margin: 0 0 12px; }
 .board + .gt-wrap { margin-top: 12px; }
@@ -997,8 +778,6 @@ h2, h3, .pc-pitch, .c-brief, .pj-tag { text-wrap: balance; }
 .contest strong { color: var(--ink); font-weight: 700; }
 .contest span::before { content: '·'; margin: 0 8px; color: var(--muted); }
 .contest .ct-host { font-size: 13px; }
-.print .contest { margin-top: 4px; }
-.print .contest, .print .contest .ct-host { font-size: 9pt; }
 @media (max-width: 640px) { .contest strong { flex: 1 1 calc(100% - 22px); } .contest span { flex: 1 1 100%; padding-left: 22px; } .contest span::before { content: none; } }
 .coin th.sel { color: #1d4f91; }
 .coin td.sel span { box-shadow: 0 0 0 2.5px #1d4f91; }
@@ -1032,8 +811,6 @@ h2, h3, .pc-pitch, .c-brief, .pj-tag { text-wrap: balance; }
 .tr-good { background: #edf7f0; border-color: #9cc9ad; } .tr-good em strong { color: #2f6f4b; }
 .tr-bad { background: #fdf1ef; border-color: #e0a79b; } .tr-bad em strong { color: #8c2f1d; }
 .tr-none { color: var(--muted); }
-.print .panel li, .print .mix-bar span, .print .board ul, .print .tr-act p, .print .tr-cell { font-size: 9pt; }
-.print .panels, .print .mix, .print .board, .print .tradeoff li { break-inside: avoid; }
 
 /* 시퀀스 다이어그램 */
 .seq { margin: 0; }
@@ -1079,7 +856,6 @@ h2, h3, .pc-pitch, .c-brief, .pj-tag { text-wrap: balance; }
 .caution.scoped th { width: 108px; color: #1d4f91; font-size: 13px; }
 .caution.scoped td strong { display: block; word-break: keep-all; }
 .caution.scoped td span { display: block; margin-top: 2px; font-size: 13.5px; color: var(--muted); word-break: keep-all; }
-.print .caution.scoped td span { font-size: 9pt; }
 
 @media screen and (max-width: 640px) {
   .day-steps { grid-template-columns: 1fr; gap: 16px; }
@@ -1110,19 +886,8 @@ h2, h3, .pc-pitch, .c-brief, .pj-tag { text-wrap: balance; }
   .caution th, .caution td { display: block; width: auto; }
   .caution th { border-bottom: 0; padding-bottom: 0; }
 }
-.print .day-steps { gap: 12px; }
-.print .day-steps li { padding: 6px 8px; }
-.print .day-steps li + li::before { left: -10px; }
-.print .day-steps strong { font-size: 9.5pt; }
-.print .day-steps span, .print .day-steps time, .print .day-foot { font-size: 8.5pt; }
-.print .tri p, .print .gt, .print .caution, .print .c-lead, .print .c-note, .print .seq-out li, .print .ladder span { font-size: 9pt; }
-.print .seq-msgs span, .print .seq-actors li { font-size: 8.5pt; }
-.print .c-points dl > div { font-size: 9pt; padding: 5px 10px; }
-.print .split td.keep, .print .split td.chg, .print .split figcaption, .print .split th { font-size: 9pt; padding: 5px 8px; }
-.print .day, .print .split, .print .c-points, .print .tri, .print .seq, .print .gt tr, .print .ladder, .print .caution { break-inside: avoid; }
 
 /* 자유 형식 사례는 짧으므로 제목과 그림이 갈라지지 않게 통째로 둔다. */
-.print .case.free { break-inside: avoid; }
 
 /* 번호 맞춤 비교, 도착 순서, 호가 소진 */
 .lanes, .arrive, .book { margin: 14px 0; }
@@ -1217,7 +982,6 @@ h2, h3, .pc-pitch, .c-brief, .pj-tag { text-wrap: balance; }
 .carry b { display: block; margin-top: 3px; font-size: 12.5px; font-variant-numeric: tabular-nums; }
 .carry b.less { color: var(--pos); }
 .carry b.more { color: var(--neg); }
-.print .fall, .print .times, .print .groups, .print .carry { break-inside: avoid; }
 @media (max-width: 560px) {
   .gp-cards { grid-template-columns: 1fr; }
   .fall li { grid-template-columns: 36% minmax(0, 1fr) 86px; gap: 6px; font-size: 12px; }
@@ -1253,7 +1017,6 @@ h2, h3, .pc-pitch, .c-brief, .pj-tag { text-wrap: balance; }
 .oc-ok { --sw: var(--pos); } .oc-part { --sw: #8cc3a6; } .oc-hold { --sw: #f3d9a4; } .oc-wait { --sw: #dfe3e7; } .oc-no { --sw: var(--neg); } .oc-gate { --sw: #dc9d96; } .oc-out { --sw: #aab4bf; }
 .oc-bar i { background: var(--sw); color: var(--ink); }
 .oc-bar i.oc-ok, .oc-bar i.oc-no { color: #fff; }
-.print .stack, .print .outcome { break-inside: avoid; }
 @media (max-width: 560px) {
   .stack ol > li { grid-template-columns: 1fr; }
   .sk-k { grid-row: auto; margin-bottom: 4px; }
@@ -1262,3 +1025,27 @@ h2, h3, .pc-pitch, .c-brief, .pj-tag { text-wrap: balance; }
 }
 @media (max-width: 880px) { .panels.three { grid-template-columns: 1fr; } }
 @media (max-width: 640px) { .shots { grid-template-columns: 1fr; } }
+
+/* 한계 접기, 기술 요약, 작은 결과 화면, PDF 보조 요약 */
+.lim-more { margin-top: 10px; }
+.lim-more > summary { cursor: pointer; font-size: 13px; font-weight: 700; color: var(--muted); }
+.lim-more > table, .lim-more > ul { margin-top: 8px; }
+.fig-small .shots, .fig-small .shots-cap { max-width: 620px; }
+/* 첫 화면: 분야 카드와 운영 문구가 한 화면에 들어오도록 위쪽 여백을 줄인다 */
+@media screen and (min-width: 761px) {
+  .hero { padding-top: 22px; }
+  .hero-meta { margin-top: 12px; }
+  .hero-meta + * { margin-top: 0; }
+  .hero .tcards { margin-top: 18px; }
+}
+/* PDF 마지막 부분: 범례만 다음 쪽으로 넘어가지 않게 간격을 줄인다 */
+/* AI와 일하는 방식: 절차 · 규칙 · 차단 · 개선 */
+.ai-layer { margin: 18px 0 8px; font-size: 13px; font-weight: 800; letter-spacing: .04em; color: #1d4f91; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.ai-layer span { font-size: 13px; font-weight: 600; letter-spacing: 0; color: var(--muted); }
+.ai-layer + .ai-flow, .ai-layer + .ai-miss { margin-top: 0; }
+.ai-layer + .ai-guard-head { margin-top: 0; }
+.ai-rules { margin: 0; display: grid; border-top: 1px solid var(--line); }
+.ai-rules div { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 4px 18px; padding: 8px 4px; border-bottom: 1px solid var(--line); align-items: baseline; }
+.ai-rules dt { font-size: 13.5px; font-weight: 800; color: var(--ink); }
+.ai-rules dd { margin: 0; font-size: 13.5px; line-height: 1.6; color: #2b3640; }
+@media screen and (max-width: 560px) { .ai-rules div { grid-template-columns: 1fr; } }

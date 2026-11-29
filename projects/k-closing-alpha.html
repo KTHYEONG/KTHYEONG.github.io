@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>K-Closing Alpha · 김태형 포트폴리오</title>
-<meta name="description" content="장 마감 직전 정보로 종가에 사서 다음 날 시초가에 파는 퀀트">
+<meta name="description" content="장 마감 직전 정보로 종가에 사서 다음 날 시초가에 파는 전략">
 <meta name="robots" content="noindex">
-<meta property="og:title" content="K-Closing Alpha · 김태형 포트폴리오"><meta property="og:description" content="장 마감 직전 정보로 종가에 사서 다음 날 시초가에 파는 퀀트"><meta property="og:type" content="website">
+<meta property="og:title" content="K-Closing Alpha · 김태형 포트폴리오"><meta property="og:description" content="장 마감 직전 정보로 종가에 사서 다음 날 시초가에 파는 전략"><meta property="og:type" content="website">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../styles.css?v=e981445e">
+<link rel="stylesheet" href="../styles.css?v=b25b2fc7">
 </head>
 <body class="web proj-page">
 <header class="site-head"><div class="wrap bar">
@@ -20,7 +20,7 @@
     <p class="crumb"><a href="../">포트폴리오</a> / 프로젝트</p>
     <div class="pj-kicker"><span class="kind kind-personal">개인</span><span class="status">진행 중</span><a class="field" href="../#finance-trading">금융 IT · 트레이딩</a><a class="field" href="../#data-eng">데이터 · 시스템</a></div>
     <h1>K-Closing Alpha</h1>
-    <p class="pj-tag">장 마감 직전 정보로 종가에 사서 다음 날 시초가에 파는 퀀트</p>
+    <p class="pj-tag">장 마감 직전 정보로 종가에 사서 다음 날 시초가에 파는 전략</p>
     
   </header>
   <section class="pj-sec">
@@ -30,7 +30,7 @@
     <dl class="meta"><div><dt>기간</dt><dd>2025.12 ~ 진행 중</dd></div><div><dt>역할</dt><dd>설계, 검증, 서버 운영 (개인 프로젝트, 구현에 AI 도구 활용)</dd></div><div><dt>기술</dt><dd><ul class="chips"><li>Python</li><li>LightGBM</li><li>pandas</li><li>PyArrow(Parquet)</li><li>aiohttp</li><li>pydantic</li><li>pytest</li><li>systemd</li></ul></dd></div><div><dt>저장소</dt><dd><a class="pc-gh repo-pill" href="https://github.com/KTHYEONG/k-closing-alpha" aria-label="K-Closing Alpha GitHub 저장소"><svg class="gh-ic" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>GitHub</span></a></dd></div></dl>
     </div></div>
     
-    <ul class="metrics"><li class="metric"><div class="m-label">일평균 순수익</div><div class="m-value">+31.27bp</div><div class="m-note">운영 전략(LGBM 상위 3종목 균등 가중), 886거래일(2023-01~2026-09) (1bp=0.01%)</div><span class="basis basis-backtest">백테스트</span></li><li class="metric"><div class="m-label">샤프지수(수익 대비 변동 크기)</div><div class="m-value">2.57</div><div class="m-note">같은 전략의 최대낙폭(고점 대비 최대 하락) 25.03%</div><span class="basis basis-backtest">백테스트</span></li></ul>
+    <ul class="metrics"><li class="metric"><div class="m-label">일평균 순수익</div><div class="m-value">+31.27bp</div><div class="m-note">운영 전략(LGBM 상위 3종목 균등 가중), 886거래일(2023-01~2026-09) . 31.27bp는 하루 약 0.31%</div><span class="basis basis-backtest">백테스트</span></li><li class="metric"><div class="m-label">최대 낙폭(고점 대비 최대 하락)</div><div class="m-value">-25.03%</div><div class="m-note">같은 전략의 샤프지수(수익 대비 변동 크기) 2.57</div><span class="basis basis-backtest">백테스트</span></li></ul>
   </section>
   
   
@@ -66,8 +66,8 @@
         <div class="chart-val">41.92</div>
       </div><div class="chart-row">
         <div class="chart-label">2칸</div>
-        <div class="chart-track"><span class="cbar hl" style="left:12.30%;width:67.70%"></span></div>
-        <div class="chart-val hl">32.36</div>
+        <div class="chart-track"><span class="cbar" style="left:12.30%;width:67.70%"></span></div>
+        <div class="chart-val">32.36</div>
       </div><div class="chart-row">
         <div class="chart-label">3칸</div>
         <div class="chart-track"><span class="cbar" style="left:12.30%;width:47.70%"></span></div>
@@ -88,6 +88,7 @@
     <div class="c-body"><div class="gt-wrap"><table class="gt"><thead><tr><th>항목</th><th>이전</th><th>이후</th></tr></thead><tbody><tr><td data-l="항목">새 기능 배포</td><td data-l="이전">꺼진 채 배포되어 서버에서 다시 켜야 적용</td><td data-l="이후">켜진 채 배포하고, 문제가 있으면 되돌려 재배포</td></tr><tr><td data-l="항목">서버 설정 유실</td><td data-l="이전">서버 환경을 다시 만들며 설정이 빠져, 수집 작업이 조용히 꺼짐</td><td data-l="이후">항상 켜 두던 스위치 7개와 꺼짐 분기를 삭제</td></tr><tr><td data-l="항목">새 스위치</td><td data-l="이전">AI 도구가 같은 패턴을 반복해 추가</td><td data-l="이후">등록부에 없으면 정책 테스트 실패</td></tr></tbody></table></div></div>
   </details></div>
   </section>
+  
   <section class="pj-sec"><h2 class="part">한계</h2><ol class="ladder"><li class="st-done"><i>확인함</i><strong>백테스트</strong><span>886거래일, 일평균 +31.27bp (비용 차감)</span></li><li class="st-now"><i>진행 중</i><strong>모의투자</strong><span>모의로 주문 과정을 점검 중. 손익 기록은 아직 없음</span></li><li class="st-todo"><i>아직 아님</i><strong>실계좌</strong><span>손익 기록 없음</span></li></ol>
   <table class="caution"><caption>주의 사항</caption><tbody><tr><th scope="row">여러 전략 중 고른 결과</th><td>118개를 비교했고 선택 편향을 보정한 값은 없습니다.</td></tr><tr><th scope="row">저장소만으로 재검증 불가</th><td>연구 문서는 비공개 저장소에 있고 원본 데이터는 공개하지 않았습니다.</td></tr></tbody></table></section>
   <nav class="pj-nav" aria-label="다른 프로젝트">

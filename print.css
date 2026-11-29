@@ -1,0 +1,169 @@
+/* PDF 전용. styles.css의 부품 모양 위에 인쇄용 크기와 배치를 덮어쓴다. 가장 작은 글자는 9pt. */
+@page { size: A4; margin: 13mm 15mm 14mm; }
+html, body.print { background: #fff; }
+body.print { margin: 0; color: #1b232b; font-size: 10.4pt; line-height: 1.55; -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  --ink: #1b232b; --muted: #3f4a55; --faint: #5b6671; --line: #cdd4db; }
+.print a { color: #1d4f91; text-decoration: none; }
+.print .sheet { height: 268mm; overflow: hidden; break-after: page; }
+.print .sheet:last-child { break-after: auto; }
+.print .sheet-in { display: flow-root; }
+.print .blk { display: flow-root; }
+.print .blk + .blk { margin-top: 3.6mm; }
+.print .p-sec { font-size: 11.6pt; font-weight: 800; border-bottom: 1.5pt solid var(--ink); padding-bottom: 1.2mm; margin: 0; }
+
+/* 표지 */
+.print .sh-cover .eyebrow { font-size: 10pt; font-weight: 700; color: #1d4f91; }
+.print .sh-cover h1 { font-size: 27pt; line-height: 1.2; margin-top: 2mm; }
+.print .sh-cover h1 .en { display: inline; font-size: 11pt; font-weight: 500; color: var(--faint); margin-left: 8px; }
+.print .cv-headline { font-size: 15pt; font-weight: 800; color: #1d4f91; margin-top: 1mm; }
+.print .cv-contact { margin-top: 1.6mm; color: var(--muted); }
+.print .cv-facts { margin: 3mm 0 0; display: grid; gap: .8mm; }
+.print .cv-facts div { display: grid; grid-template-columns: 20mm minmax(0, 1fr); font-size: 9.4pt; }
+.print .cv-facts dt { font-weight: 800; }
+.print .cv-facts dd { margin: 0; color: var(--muted); white-space: pre-wrap; }
+.print .cv-lead { margin-top: 3.4mm; font-size: 10.8pt; }
+.print .sh-cover .blk + .blk { margin-top: 0; }
+.print .sh-cover .blk:nth-child(2) { margin-top: 3.6mm; }
+.print .cv-proj { padding: 2.8mm 0 3mm; border-bottom: .6pt solid var(--line); }
+.print .cv-proj h3 { font-size: 13.4pt; line-height: 1.3; margin: 0; }
+.print .cv-proj h3 span, .print .p-sub h3 span { font-size: 9.4pt; font-weight: 500; color: var(--faint); margin-left: 8px; }
+.print .cv-ps { margin: 1.4mm 0 0; display: grid; gap: .6mm; }
+.print .cv-ps div { display: grid; grid-template-columns: 12mm minmax(0, 1fr); }
+.print .cv-ps dt { font-size: 10pt; font-weight: 800; color: var(--faint); }
+.print .cv-ps dd { margin: 0; font-size: 10.2pt; line-height: 1.5; }
+.print .cv-ps .ps-a dt { color: #1d4f91; }
+.print .cv-ps .ps-a dd { font-weight: 800; }
+.print .cv-meta { font-size: 9.2pt; color: var(--muted); margin: 1.2mm 0 0 12mm; line-height: 1.45; }
+.print .cv-meta b { color: var(--ink); }
+.print .cv-subline { margin-top: 3mm; font-size: 9.6pt; color: var(--muted); }
+.print .cv-subline b { color: var(--ink); margin-right: 4px; }
+
+/* 수치 */
+.print .p-nums { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; margin: 2mm 0 0; padding: 0; list-style: none; }
+.print .p-nums strong { display: block; font-size: 14.5pt; line-height: 1.3; color: #1d4f91; }
+.print .p-nums span { display: block; font-size: 9.2pt; line-height: 1.45; color: var(--muted); }
+.print .cv-proj .p-nums { margin-left: 12mm; margin-top: 1.8mm; }
+.print .p-sum + .p-nums { border-top: .6pt solid var(--line); border-bottom: .6pt solid var(--line); padding: 2.4mm 0; margin-top: 3mm; }
+
+/* 프로젝트 머리 */
+.print .p-head { border-bottom: 1.5pt solid var(--ink); padding-bottom: 2.4mm; }
+.print .p-head.has-aw { display: grid; grid-template-columns: minmax(0, 1fr) 27mm; gap: 6mm; align-items: start; }
+.print .p-head h2 { font-size: 20pt; line-height: 1.25; margin: 0; }
+.print .p-head h2 span { font-size: 9.4pt; font-weight: 500; color: var(--faint); margin-left: 8px; }
+.print .p-tag { font-size: 12pt; color: var(--muted); }
+.print .p-meta { font-size: 9.2pt; color: var(--muted); line-height: 1.6; margin-top: 1.2mm; }
+.print .p-meta .repo { font-size: inherit; }
+.print .p-head .contest { margin: 1.4mm 0 0; font-size: 9.4pt; }
+.print .p-head .contest .ct-host { font-size: 9.2pt; }
+.print .award { margin: 0; }
+.print .award img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 3px; }
+.print .p-sum { font-size: 10.4pt; }
+.print .p-running { display: flex; justify-content: space-between; gap: 6mm; font-size: 9.2pt; color: var(--faint); border-bottom: .6pt solid var(--line); padding-bottom: 1.4mm; }
+.print .p-running b { color: var(--ink); }
+.print .scope { display: grid; grid-template-columns: 1.5fr 1fr; gap: 4mm; margin: 0; }
+.print .scope > div { padding: 2.2mm 3mm; font-size: 9.6pt; line-height: 1.5; border-radius: 3px; }
+.print .scope h5 { font-size: 9.8pt; margin-bottom: 1mm; }
+.print .scope li { margin: 0; }
+
+/* 동작 흐름 */
+.print .day { margin: 0; padding: 0; border: 0; background: none; }
+.print .day-lead, .print .day-note { font-size: 10.2pt; font-weight: 700; color: #1d4f91; margin: 0 0 2mm; }
+.print .day-lead strong { color: inherit; }
+.print .day-steps { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 3mm; margin: 0; }
+.print .day-steps li { display: block; border: 0; border-top: 2.2pt solid #a9bbd3; border-radius: 0; background: none; padding: 1.2mm 0 0; box-shadow: none; }
+.print .day-steps li.hl { border-top-color: #1d4f91; background: none; }
+.print .day-steps li + li::before { content: none; }
+.print .day-steps time { display: block; font-size: 9.2pt; font-weight: 700; color: #1d4f91; }
+.print .day-steps strong { display: block; font-size: 10pt; line-height: 1.4; }
+.print .day-steps span { display: block; font-size: 9.2pt; line-height: 1.45; color: var(--muted); }
+.print .day-foot { font-size: 9.2pt; color: var(--faint); margin: 1.6mm 0 0; }
+
+/* 사례: 카드 상자 대신 굵은 선과 제목으로 구분한다 */
+.print .case.free { border: 0; border-top: 1.5pt solid var(--ink); border-radius: 0; padding: 2.6mm 0 0; margin: 0; background: none; box-shadow: none; }
+.print .case .c-head { margin: 0 0 2mm; padding: 0; border: 0; }
+.print .case h3 { font-size: 13pt; line-height: 1.4; margin: 0; max-width: none; }
+.print .case h3 em { font-style: normal; color: #1d4f91; margin-right: 6px; }
+.print .case .c-key { font-size: 10.4pt; font-weight: 700; color: #1d4f91; margin: .6mm 0 0; }
+.print .case .c-key small { font-size: 9.2pt; font-weight: 500; color: var(--faint); margin-left: 8px; }
+.print .c-lead { font-size: 10.2pt; margin: 0 0 2mm; max-width: none; line-height: 1.55; }
+.print .c-note { font-size: 9.4pt; margin: 2mm 0 0; }
+.print .case figure, .print .case .gt-wrap, .print .case .c-points, .print .case .tri, .print .case .board, .print .case .tradeoff, .print .case .pc-ex { margin-top: 2mm; margin-bottom: 0; }
+.print .case figcaption { font-size: 9.2pt; line-height: 1.45; margin-top: 1.4mm; }
+.print .tri { display: grid; grid-template-columns: 1fr; gap: 1mm; border: 0; background: none; }
+.print .tri > div { display: grid; grid-template-columns: 12mm minmax(0, 1fr); border: 0; background: none; padding: 0; }
+.print .tri h5 { font-size: 10pt; color: var(--faint); margin: 0; }
+.print .tri p { font-size: 10.2pt; margin: 0; }
+.print .tri > div:last-child p { font-weight: 800; }
+.print .gt { font-size: 9.6pt; margin: 0; }
+.print .gt th, .print .gt td { padding: 1.5mm 2.4mm 1.5mm 0; line-height: 1.45; }
+.print .c-points { border: 0; padding: 0; background: none; }
+.print .c-points dl { border-top: .8pt solid var(--ink); }
+.print .c-points dl > div { font-size: 9.6pt; padding: 1.5mm 0; line-height: 1.5; grid-template-columns: 24mm minmax(0, 1fr); }
+.print .verdict { margin-top: 2.4mm; padding: .4mm 0 .4mm 3mm; background: none; border: 0; border-left: 2.4pt solid #1d4f91; border-radius: 0; }
+.print .verdict .vd-head { font-size: 10.2pt; margin: 0; }
+.print .verdict .vd-d { font-size: 9.4pt; margin: .4mm 0 0; color: var(--muted); }
+.print .p-steps { display: flex; gap: 5mm; margin: 2.4mm 0 0; padding: 0; list-style: none; }
+.print .p-steps li { position: relative; flex: 1; display: flex; align-items: center; justify-content: center; text-align: center; border: .7pt solid #9fb2cc; border-radius: 3px; padding: 2mm 1mm; font-size: 9.4pt; font-weight: 600; line-height: 1.4; }
+.print .p-steps li + li::before { content: '→'; position: absolute; left: -4mm; color: var(--faint); }
+.print .p-steps li.bad { border: .9pt dashed #b4443a; color: #9c352c; }
+.print .p-out { width: 100%; border-collapse: collapse; margin-top: 2.4mm; font-size: 9.6pt; }
+.print .p-out th, .print .p-out td { text-align: left; vertical-align: top; border-bottom: .6pt solid var(--line); padding: 1.5mm 2mm 1.5mm 0; }
+.print .p-out thead th { font-size: 9.2pt; color: var(--muted); border-bottom: .9pt solid var(--ink); }
+.print .p-out tbody th { width: 30mm; font-weight: 800; }
+.print .p-out .o-ok { color: #1d6b49; } .print .p-out .o-hold { color: #8a5a00; } .print .p-out .o-stop { color: #9c352c; }
+
+/* 사례 안의 그림 */
+.print .day-steps.p-x { gap: 3mm; }
+.print .panel li, .print .board ul, .print .board li, .print .tr-act p, .print .tr-cell, .print .mix-bar span { font-size: 9.4pt; line-height: 1.45; }
+.print .panels { gap: 3mm; }
+.print .panel { padding: 2mm 3mm; }
+.print .panel h5 { font-size: 9.6pt; margin-bottom: 1mm; }
+.print .panel li { margin: .6mm 0; }
+.print .board { gap: 3mm; }
+.print .board section { padding: 2mm 3mm; }
+.print .board h4 { font-size: 9.8pt; margin-bottom: 1mm; }
+.print .chart { padding: 0; border: 0; background: none; }
+.print .chart-title { font-size: 9.8pt; }
+.print .chart-title .basis { display: none; }
+.print .repo { white-space: nowrap; }
+.print .chart-row { font-size: 9.4pt; grid-template-columns: 38mm 1fr 16mm; margin: .8mm 0; }
+.print .chart-track { height: 3.6mm; }
+.print .chart-caption { font-size: 9.2pt; }
+.print .tradeoff li { padding: 2mm 0; }
+.print .ex2-col { padding: 2mm 2.6mm; }
+.print .ex2-col p { font-size: 9.2pt; line-height: 1.45; }
+.print .arrive li { padding: 1.4mm 2mm; }
+.print .lanes td, .print .lanes th { padding-top: 1mm; padding-bottom: 1mm; font-size: 9.4pt; }
+.print .split th, .print .split td.keep, .print .split td.chg { font-size: 9.4pt; padding: 1.3mm 2mm; }
+
+/* 확인한 범위와 한계 */
+.print .p-stages { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 2mm 0 0; }
+.print .p-stages dt { font-size: 9.4pt; font-weight: 800; color: var(--faint); }
+.print .p-stages .st-done dt { color: #1d6b49; } .print .p-stages .st-now dt { color: #8a5a00; }
+.print .p-stages dd { margin: .4mm 0 0; font-size: 9.4pt; line-height: 1.45; color: var(--muted); }
+.print .p-limits { margin: 2mm 0 0; padding-left: 4.5mm; list-style: disc; }
+.print .p-limits li { font-size: 9.6pt; margin-top: .8mm; line-height: 1.5; }
+
+/* 마지막 쪽 */
+.print .p-sub { padding: 2.4mm 0 2.6mm; border-bottom: .6pt solid var(--line); }
+.print .p-sub h3 { font-size: 13.4pt; margin: 0 0 1mm; }
+.print .p-sub > p { font-size: 9.8pt; }
+.print .p-sub .p-nums { grid-template-columns: repeat(auto-fit, minmax(48mm, 1fr)); gap: 4mm; }
+.print .p-sub .p-nums strong { font-size: 12.5pt; }
+.print .p-sub > .p-subfoot { font-size: 9.2pt; color: var(--faint); margin-top: 1.6mm; }
+.print .p-subfoot b { color: var(--ink); }
+.print .ai-block { margin: 0; padding: 0; border: 0; background: none; }
+.print .ai-block > .sub { font-size: 11.6pt; font-weight: 800; color: var(--ink); letter-spacing: 0; border-bottom: 1.5pt solid var(--ink); padding-bottom: 1.2mm; margin: 0 0 2mm; }
+.print .ai-lead { font-size: 10.6pt; margin: 0; }
+.print .ai-layer { margin: 3mm 0 1.4mm; font-size: 10pt; }
+.print .ai-layer span { font-size: 9.2pt; }
+.print .ai-flow { margin: 0; gap: 2mm; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.print .ai-flow li { padding: 1.6mm 2mm; }
+.print .ai-k { font-size: 9.6pt; }
+.print .ai-who { font-size: 9.2pt; line-height: 1.4; }
+.print .ai-rules div { grid-template-columns: 24mm minmax(0, 1fr); gap: 3mm; padding: 1mm 0; }
+.print .ai-rules dt, .print .ai-rules dd { font-size: 9.4pt; line-height: 1.45; }
+.print .ai-guard-head { margin: 0; font-size: 9.2pt; }
+.print .ai-guard-head, .print .ai-guards li { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr) 22mm; gap: 1px 3mm; }
+.print .ai-guards li { padding: 1.1mm 0; }
+.print .ai-risk, .print .ai-guards strong, .print .ai-scope { font-size: 9.4pt; line-height: 1.4; }
