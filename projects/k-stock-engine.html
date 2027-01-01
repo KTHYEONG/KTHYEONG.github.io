@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex">
 <meta property="og:title" content="K-Stock Engine · 김태형 포트폴리오"><meta property="og:description" content="국내주식 팩터 전략의 연구·검증과 장전 목표 가상 기록"><meta property="og:type" content="website">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../styles.css?v=b25b2fc7">
+<link rel="stylesheet" href="../styles.css?v=16da2810">
 </head>
 <body class="web proj-page">
 <header class="site-head"><div class="wrap bar">
@@ -27,7 +27,7 @@
     <h2 class="part">개요</h2>
     <div class="pj-ov"><div class="pj-ov-main">
     <p class="pj-summary">가격·수급·재무 지표 52개로 LightGBM이 종목 순위를 매기고, 지수선물 포지션으로 시장 노출을 조절하는 전략입니다. 백테스트가 미래 정보와 반복 조정으로 부풀려지지 않도록 검사와 판정 규칙을 코드에 두었고, 서버는 장 시작 전에 확정한 목표를 가상 장부에만 기록합니다.</p>
-    <dl class="meta"><div><dt>기간</dt><dd>2026.01 ~ 진행 중</dd></div><div><dt>역할</dt><dd>설계, 검증, 서버 운영 (개인 프로젝트, 구현에 AI 도구 활용)</dd></div><div><dt>기술</dt><dd><ul class="chips"><li>Python</li><li>Polars</li><li>PyArrow(Parquet)</li><li>SQLite</li><li>LightGBM</li><li>Docker</li><li>systemd</li><li>GitHub Actions</li><li>rclone</li><li>pytest</li><li>mypy</li></ul></dd></div><div><dt>저장소</dt><dd><span class="repo none">비공개 저장소 (면접 시 시연 가능)</span></dd></div></dl>
+    <dl class="meta"><div><dt>기간</dt><dd>2026.01 ~ 진행 중</dd></div><div><dt>역할</dt><dd>설계, 검증, 서버 운영 (개인 프로젝트, 구현에 AI 도구 활용)</dd></div><div><dt>기술</dt><dd><ul class="chips"><li>Python</li><li>Polars</li><li>PyArrow(Parquet)</li><li>SQLite</li><li>LightGBM</li><li>Docker</li><li>systemd</li><li>GitHub Actions</li><li>rclone</li><li>pytest</li><li>mypy</li></ul></dd></div></dl>
     </div></div>
     
     <ul class="metrics"><li class="metric"><div class="m-label">백테스트 연복리 수익률(CAGR)</div><div class="m-value">+49.43%</div><div class="m-note">2018-01 ~ 2026-10, 비용·세금 반영. 같은 구성에서 지수선물 포지션을 빼면 +41.54%</div><span class="basis basis-backtest">백테스트</span></li><li class="metric"><div class="m-label">최대 낙폭(고점 대비 최대 하락)</div><div class="m-value">-23.47%</div><div class="m-note">샤프지수(수익 대비 변동 크기) 1.50. 지수선물 포지션을 빼면 낙폭 -42.77%</div><span class="basis basis-backtest">백테스트</span></li></ul>

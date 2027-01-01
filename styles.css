@@ -224,7 +224,6 @@ details.subs li { display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
 .status { margin-left: 6px; font-size: 11.5px; font-weight: 700; color: var(--pos); background: var(--mine); padding: 3px 8px; border-radius: 99px; }
 .status.st-done { color: #4b5563; background: #eef0f3; }
 .repo { word-break: break-all; font-size: 13px; }
-.repo.none { color: var(--faint); }
 
 /* 대표 결과 */
 .highlights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 16px 0 0; }
