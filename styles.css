@@ -1048,3 +1048,17 @@ h2, h3, .pc-pitch, .c-brief, .pj-tag { text-wrap: balance; }
 .ai-rules dt { font-size: 13.5px; font-weight: 800; color: var(--ink); }
 .ai-rules dd { margin: 0; font-size: 13.5px; line-height: 1.6; color: #2b3640; }
 @media screen and (max-width: 560px) { .ai-rules div { grid-template-columns: 1fr; } }
+
+/* 코드·테스트 근거 */
+.proof { margin-top: 16px; border-top: 1px solid var(--line); min-width: 0; contain: inline-size; }
+.proof > summary { cursor: pointer; padding: 12px 0 4px; font-size: 14px; font-weight: 700; color: var(--muted); }
+.proof-code { margin: 0; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: #f6f7f9; }
+.proof-code figcaption { padding: 7px 12px; border-bottom: 1px solid var(--line); font-size: 12px; font-weight: 700; color: var(--muted); overflow-wrap: anywhere; }
+.proof-code pre { margin: 0; padding: 12px; overflow-x: auto; font-size: 12.5px; line-height: 1.6; }
+.proof-code pre code { display: block; width: max-content; padding: 0; background: none; border: 0; font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace; white-space: pre; }
+.proof-title { margin: 8px 0 10px; font-weight: 700; }
+.proof-why { list-style: none; margin: 12px 0 0; padding: 0; font-size: 14px; }
+.proof-why li { display: flex; gap: 8px; padding: 7px 0; border-bottom: 1px solid var(--line); }
+.proof-why i { font-style: normal; font-weight: 700; flex: none; }
+.proof-code code b { font-family: 'Pretendard Variable', sans-serif; font-size: 15px; line-height: 1; }
+@media (max-width: 600px) { .proof-code pre code { width: auto; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 11.5px; } }
