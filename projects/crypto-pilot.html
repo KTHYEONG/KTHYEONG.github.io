@@ -13,7 +13,7 @@
 <body class="web proj-page">
 <header class="site-head"><div class="wrap bar">
   <a class="brand" href="../">김태형</a>
-  <nav aria-label="페이지 이동"><a href="../#tracks">← 목록</a><a class="gh" href="https://github.com/KTHYEONG/crypto-pilot">GitHub</a></nav>
+  <nav aria-label="페이지 이동"><a href="../#tracks">← 목록</a></nav>
 </div></header>
 <main class="wrap proj">
   <header class="pj-head">
@@ -27,7 +27,7 @@
     <h2 class="part">개요</h2>
     <div class="pj-ov"><div class="pj-ov-main">
     <p class="pj-summary">거래대금 상위 20개 선물 종목을 주문 흐름과 가격 추세 신호로 순위를 매겨 매일 비중을 조정하는 전략입니다. 빌린 돈을 포함한 투자 배율(레버리지)을 높이면 수익이 커 보이기 쉬워, 증거금·강제청산·수수료까지 계산하는 시뮬레이터로 확인하고 서버에서는 모의 매매만 실행합니다.</p>
-    <dl class="meta"><div><dt>기간</dt><dd>2026</dd></div><div><dt>역할</dt><dd>설계, 검증, 서버 운영 (개인 프로젝트, 구현에 AI 도구 활용)</dd></div><div><dt>기술</dt><dd><ul class="chips"><li>Python</li><li>pandas</li><li>PyArrow</li><li>asyncio</li><li>aiohttp</li><li>ccxt</li><li>Pydantic</li><li>LightGBM</li><li>Docker Compose</li><li>GitHub Actions</li><li>pytest</li></ul></dd></div><div><dt>저장소</dt><dd><a class="pc-gh repo-pill" href="https://github.com/KTHYEONG/crypto-pilot" aria-label="Crypto Pilot GitHub 저장소"><svg class="gh-ic" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>GitHub</span></a></dd></div></dl>
+    <dl class="meta"><div><dt>기간</dt><dd>2026</dd></div><div><dt>역할</dt><dd>설계, 검증, 서버 운영 (개인 프로젝트, 구현에 AI 도구 활용)</dd></div><div><dt>기술</dt><dd><ul class="chips"><li>Python</li><li>pandas</li><li>PyArrow</li><li>asyncio</li><li>aiohttp</li><li>ccxt</li><li>Pydantic</li><li>LightGBM</li><li>Docker Compose</li><li>GitHub Actions</li><li>pytest</li></ul></dd></div><div><dt>저장소</dt><dd><span class="repo none">비공개 저장소 (면접 시 시연 가능)</span></dd></div></dl>
     </div></div>
     
     <ul class="metrics"><li class="metric"><div class="m-label">배율 1배 연복리 수익률(CAGR)</div><div class="m-value">+44.0%</div><div class="m-note">과거 데이터 재현, 2021.04~2026.07, 시장가, 수수료·펀딩비 반영. 최대 낙폭 -17.9%</div><span class="basis basis-replay">재현 시뮬레이션</span></li><li class="metric"><div class="m-label">배율을 쓴 1,000달러 계좌의 CAGR</div><div class="m-value">+212.7%</div><div class="m-note">2021.04~2026.10, 지정가, 평균 약 3.8배·최대 5.75배, 최대 낙폭 -51.2%, 강제청산 0회. 배율 상한 3배를 없앤 설정</div><span class="basis basis-replay">재현 시뮬레이션</span></li></ul>

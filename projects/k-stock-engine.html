@@ -13,7 +13,7 @@
 <body class="web proj-page">
 <header class="site-head"><div class="wrap bar">
   <a class="brand" href="../">김태형</a>
-  <nav aria-label="페이지 이동"><a href="../#tracks">← 목록</a><a class="gh" href="https://github.com/KTHYEONG/k-stock-engine">GitHub</a></nav>
+  <nav aria-label="페이지 이동"><a href="../#tracks">← 목록</a></nav>
 </div></header>
 <main class="wrap proj">
   <header class="pj-head">
@@ -27,7 +27,7 @@
     <h2 class="part">개요</h2>
     <div class="pj-ov"><div class="pj-ov-main">
     <p class="pj-summary">가격·수급·재무 지표 52개로 LightGBM이 종목 순위를 매기고, 지수선물 포지션으로 시장 노출을 조절하는 전략입니다. 백테스트가 미래 정보와 반복 조정으로 부풀려지지 않도록 검사와 판정 규칙을 코드에 두었고, 서버는 장 시작 전에 확정한 목표를 가상 장부에만 기록합니다.</p>
-    <dl class="meta"><div><dt>기간</dt><dd>2026.01 ~ 진행 중</dd></div><div><dt>역할</dt><dd>설계, 검증, 서버 운영 (개인 프로젝트, 구현에 AI 도구 활용)</dd></div><div><dt>기술</dt><dd><ul class="chips"><li>Python</li><li>Polars</li><li>PyArrow(Parquet)</li><li>SQLite</li><li>LightGBM</li><li>Docker</li><li>systemd</li><li>GitHub Actions</li><li>rclone</li><li>pytest</li><li>mypy</li></ul></dd></div><div><dt>저장소</dt><dd><a class="pc-gh repo-pill" href="https://github.com/KTHYEONG/k-stock-engine" aria-label="K-Stock Engine GitHub 저장소"><svg class="gh-ic" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>GitHub</span></a></dd></div></dl>
+    <dl class="meta"><div><dt>기간</dt><dd>2026.01 ~ 진행 중</dd></div><div><dt>역할</dt><dd>설계, 검증, 서버 운영 (개인 프로젝트, 구현에 AI 도구 활용)</dd></div><div><dt>기술</dt><dd><ul class="chips"><li>Python</li><li>Polars</li><li>PyArrow(Parquet)</li><li>SQLite</li><li>LightGBM</li><li>Docker</li><li>systemd</li><li>GitHub Actions</li><li>rclone</li><li>pytest</li><li>mypy</li></ul></dd></div><div><dt>저장소</dt><dd><span class="repo none">비공개 저장소 (면접 시 시연 가능)</span></dd></div></dl>
     </div></div>
     
     <ul class="metrics"><li class="metric"><div class="m-label">백테스트 연복리 수익률(CAGR)</div><div class="m-value">+49.43%</div><div class="m-note">2018-01 ~ 2026-10, 비용·세금 반영. 같은 구성에서 지수선물 포지션을 빼면 +41.54%</div><span class="basis basis-backtest">백테스트</span></li><li class="metric"><div class="m-label">최대 낙폭(고점 대비 최대 하락)</div><div class="m-value">-23.47%</div><div class="m-note">샤프지수(수익 대비 변동 크기) 1.50. 지수선물 포지션을 빼면 낙폭 -42.77%</div><span class="basis basis-backtest">백테스트</span></li></ul>
